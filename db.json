@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    },
+    {
+      "username": "ZXZXXZ",
+      "password": "vsf",
+      "id": 2
+    },
+    {
+      "username": "elsheba",
+      "password": "1234",
+      "id": 3
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 4
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 5
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 6
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 7
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 8
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 9
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 10
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 11
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 12
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 13
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 14
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 15
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 16
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 17
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 18
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 19
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 20
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 21
+    },
+    {
+      "username": "admin",
+      "password": "123456",
+      "id": 22
+    },
+    {
+      "username": "jmhnv",
+      "password": "jmjvh",
+      "id": 23
+    },
+    {
+      "username": "user@gmail.com",
+      "password": "123456",
+      "id": 24
+    },
+    {
+      "username": "user@gmail.com",
+      "password": "123456",
+      "id": 25
+    },
+    {
+      "username": "user@gmail.com",
+      "password": "123456",
+      "id": 26
+    },
+    {
+      "username": "SMNBMN",
+      "password": "admhmn",
+      "id": 27
+    },
+    {
+      "username": "ASSASSD",
+      "password": "asmnjmnSMA",
+      "id": 28
+    }
+  ],
+  "register": [
+    {
+      "name": "",
+      "email": "",
+      "username": "",
+      "password": "",
+      "id": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
